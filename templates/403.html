@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}Access restricted{% endblock %}{% block content %}<div class="empty-state spacious"><h1>This area is restricted.</h1><p>Your account doesn’t have permission for this action. Contact HR if your role needs updating.</p><a href="{% url 'dashboard' %}" class="button primary">Return to overview</a></div>{% endblock %}

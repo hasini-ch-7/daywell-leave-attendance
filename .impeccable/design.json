@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T09:02:59.675777+00:00",
+  "title": "Design System: Daywell",
+  "extensions": {
+    "colorMeta": {
+      "pine": {
+        "role": "primary",
+        "displayName": "Pine",
+        "tonalRamp": [
+          "oklch(15% 0.0270 155)",
+          "oklch(27% 0.0540 155)",
+          "oklch(39% 0.0765 155)",
+          "oklch(51% 0.0900 155)",
+          "oklch(63% 0.0900 155)",
+          "oklch(75% 0.0720 155)",
+          "oklch(87% 0.0450 155)",
+          "oklch(95% 0.0180 155)"
+        ]
+      },
+      "pine-dark": {
+        "role": "primary",
+        "displayName": "Deep pine",
+        "tonalRamp": [
+          "oklch(15% 0.0270 155)",
+          "oklch(27% 0.0540 155)",
+          "oklch(39% 0.0765 155)",
+          "oklch(51% 0.0900 155)",
+          "oklch(63% 0.0900 155)",
+          "oklch(75% 0.0720 155)",
+          "oklch(87% 0.0450 155)",
+          "oklch(95% 0.0180 155)"
+        ]
+      },
+      "pine-hover": {
+        "role": "primary",
+        "displayName": "Pine hover",
+        "tonalRamp": [
+          "oklch(15% 0.0270 155)",
+          "oklch(27% 0.0540 155)",
+          "oklch(39% 0.0765 155)",
+          "oklch(51% 0.0900 155)",
+          "oklch(63% 0.0900 155)",
+          "oklch(75% 0.0720 155)",
+          "oklch(87% 0.0450 155)",
+          "oklch(95% 0.0180 155)"
+        ]
+      },
+      "moss": {
+        "role": "primary",
+        "displayName": "Moss",
+        "tonalRamp": [
+          "oklch(15% 0.0135 125)",
+          "oklch(27% 0.0270 125)",
+          "oklch(39% 0.0382 125)",
+          "oklch(51% 0.0450 125)",
+          "oklch(63% 0.0450 125)",
+          "oklch(75% 0.0360 125)",
+          "oklch(87% 0.0225 125)",
+          "oklch(95% 0.0090 125)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool green ground",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Botanical ink",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted green",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Fine green line",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft green",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "annual": {
+        "role": "secondary",
+        "displayName": "Annual green",
+        "tonalRamp": [
+          "oklch(15% 0.0270 155)",
+          "oklch(27% 0.0540 155)",
+          "oklch(39% 0.0765 155)",
+          "oklch(51% 0.0900 155)",
+          "oklch(63% 0.0900 155)",
+          "oklch(75% 0.0720 155)",
+          "oklch(87% 0.0450 155)",
+          "oklch(95% 0.0180 155)"
+        ]
+      },
+      "sick": {
+        "role": "secondary",
+        "displayName": "Sick ochre",
+        "tonalRamp": [
+          "oklch(15% 0.0270 85)",
+          "oklch(27% 0.0540 85)",
+          "oklch(39% 0.0765 85)",
+          "oklch(51% 0.0900 85)",
+          "oklch(63% 0.0900 85)",
+          "oklch(75% 0.0720 85)",
+          "oklch(87% 0.0450 85)",
+          "oklch(95% 0.0180 85)"
+        ]
+      },
+      "personal": {
+        "role": "secondary",
+        "displayName": "Personal violet",
+        "tonalRamp": [
+          "oklch(15% 0.0270 305)",
+          "oklch(27% 0.0540 305)",
+          "oklch(39% 0.0765 305)",
+          "oklch(51% 0.0900 305)",
+          "oklch(63% 0.0900 305)",
+          "oklch(75% 0.0720 305)",
+          "oklch(87% 0.0450 305)",
+          "oklch(95% 0.0180 305)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Focus green",
+        "tonalRamp": [
+          "oklch(15% 0.0270 155)",
+          "oklch(27% 0.0540 155)",
+          "oklch(39% 0.0765 155)",
+          "oklch(51% 0.0900 155)",
+          "oklch(63% 0.0900 155)",
+          "oklch(75% 0.0720 155)",
+          "oklch(87% 0.0450 155)",
+          "oklch(95% 0.0180 155)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Field border",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "approved-bg": {
+        "role": "secondary",
+        "displayName": "Approved background",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "approved-text": {
+        "role": "secondary",
+        "displayName": "Approved text",
+        "tonalRamp": [
+          "oklch(15% 0.0270 155)",
+          "oklch(27% 0.0540 155)",
+          "oklch(39% 0.0765 155)",
+          "oklch(51% 0.0900 155)",
+          "oklch(63% 0.0900 155)",
+          "oklch(75% 0.0720 155)",
+          "oklch(87% 0.0450 155)",
+          "oklch(95% 0.0180 155)"
+        ]
+      },
+      "pending-bg": {
+        "role": "secondary",
+        "displayName": "Pending background",
+        "tonalRamp": [
+          "oklch(15% 0.0054 85)",
+          "oklch(27% 0.0108 85)",
+          "oklch(39% 0.0153 85)",
+          "oklch(51% 0.0180 85)",
+          "oklch(63% 0.0180 85)",
+          "oklch(75% 0.0144 85)",
+          "oklch(87% 0.0090 85)",
+          "oklch(95% 0.0036 85)"
+        ]
+      },
+      "pending-text": {
+        "role": "secondary",
+        "displayName": "Pending text",
+        "tonalRamp": [
+          "oklch(15% 0.0270 85)",
+          "oklch(27% 0.0540 85)",
+          "oklch(39% 0.0765 85)",
+          "oklch(51% 0.0900 85)",
+          "oklch(63% 0.0900 85)",
+          "oklch(75% 0.0720 85)",
+          "oklch(87% 0.0450 85)",
+          "oklch(95% 0.0180 85)"
+        ]
+      },
+      "rejected-bg": {
+        "role": "secondary",
+        "displayName": "Rejected background",
+        "tonalRamp": [
+          "oklch(15% 0.0054 28)",
+          "oklch(27% 0.0108 28)",
+          "oklch(39% 0.0153 28)",
+          "oklch(51% 0.0180 28)",
+          "oklch(63% 0.0180 28)",
+          "oklch(75% 0.0144 28)",
+          "oklch(87% 0.0090 28)",
+          "oklch(95% 0.0036 28)"
+        ]
+      },
+      "rejected-text": {
+        "role": "secondary",
+        "displayName": "Rejected text",
+        "tonalRamp": [
+          "oklch(15% 0.0270 28)",
+          "oklch(27% 0.0540 28)",
+          "oklch(39% 0.0765 28)",
+          "oklch(51% 0.0900 28)",
+          "oklch(63% 0.0900 28)",
+          "oklch(75% 0.0720 28)",
+          "oklch(87% 0.0450 28)",
+          "oklch(95% 0.0180 28)"
+        ]
+      },
+      "neutral-bg": {
+        "role": "neutral",
+        "displayName": "Neutral background",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      },
+      "neutral-text": {
+        "role": "neutral",
+        "displayName": "Neutral text",
+        "tonalRamp": [
+          "oklch(15% 0.0054 155)",
+          "oklch(27% 0.0108 155)",
+          "oklch(39% 0.0153 155)",
+          "oklch(51% 0.0180 155)",
+          "oklch(63% 0.0180 155)",
+          "oklch(75% 0.0144 155)",
+          "oklch(87% 0.0090 155)",
+          "oklch(95% 0.0036 155)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Page heading",
+        "purpose": "Responsive Lora page headings."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Lora section titles."
+      },
+      "title": {
+        "displayName": "Record title",
+        "purpose": "Compact Manrope titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Manrope general copy and working data."
+      },
+      "label": {
+        "displayName": "Control label",
+        "purpose": "Manrope control and working labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "mobile-drawer",
+        "value": "8px 0 30px #153e3526",
+        "purpose": "Open mobile navigation only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-state",
+        "value": "background .16s, border-color .16s",
+        "purpose": "Button hover changes; disabled under prefers-reduced-motion."
+      },
+      {
+        "name": "drawer",
+        "value": "transform .2s ease-out, visibility .2s",
+        "purpose": "Mobile navigation slide; disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1600px"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "1150px"
+      },
+      {
+        "name": "stacked",
+        "value": "850px"
+      },
+      {
+        "name": "mobile",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action on a working surface.",
+      "html": "<button class=\"ds-button ds-primary\">Request leave</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 17px;border:1px solid transparent;border-radius:7px;font:650 .875rem/1.4 var(--font,Manrope,Arial,sans-serif);cursor:pointer;transition:background .16s,border-color .16s}.ds-button:disabled{opacity:.65;cursor:wait}.ds-button:focus-visible{outline:3px solid var(--focus,#56846b);outline-offset:4px}.ds-primary{background:var(--pine);color:var(--white)}.ds-primary:hover{background:var(--pine-hover)}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A supporting action beside the main action.",
+      "html": "<button class=\"ds-button ds-secondary\">Cancel</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 17px;border:1px solid transparent;border-radius:7px;font:650 .875rem/1.4 var(--font,Manrope,Arial,sans-serif);cursor:pointer;transition:background .16s,border-color .16s}.ds-button:disabled{opacity:.65;cursor:wait}.ds-button:focus-visible{outline:3px solid var(--focus,#56846b);outline-offset:4px}.ds-secondary{background:var(--white);color:var(--ink);border-color:#c9d7ce}.ds-secondary:hover{background:var(--soft);border-color:#9eb7a6}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}"
+    },
+    {
+      "name": "Destructive outline button",
+      "kind": "button",
+      "description": "Explicitly named rejection action.",
+      "html": "<button class=\"ds-button ds-danger\">Reject request</button>",
+      "css": ".ds-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 17px;border:1px solid transparent;border-radius:7px;font:650 .875rem/1.4 var(--font,Manrope,Arial,sans-serif);cursor:pointer;transition:background .16s,border-color .16s}.ds-button:disabled{opacity:.65;cursor:wait}.ds-button:focus-visible{outline:3px solid var(--focus,#56846b);outline-offset:4px}.ds-danger{color:#a63a37;background:var(--white);border-color:#d5b9b6}.ds-danger:hover{background:#fff0ed}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Labeled editable fields with a visible focus ring.",
+      "html": "<label class=\"ds-field\">Reason<input class=\"ds-input\" placeholder=\"Add a short reason\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:7px;color:var(--ink);font:650 .8125rem/1.6 var(--font,Manrope,Arial,sans-serif)}.ds-input{color:var(--ink);background:var(--white);border:1px solid var(--field-border,#b9c9bf);border-radius:7px;padding:11px 13px;min-height:44px;font:400 .9375rem/1.6 var(--font,Manrope,Arial,sans-serif);caret-color:var(--pine)}.ds-input::placeholder{color:#667a6e}.ds-input:focus-visible{outline:3px solid var(--focus,#56846b);outline-offset:4px}"
+    },
+    {
+      "name": "Rail navigation",
+      "kind": "nav",
+      "refersTo": "nav-active",
+      "description": "Moss active state inside the pine navigation rail.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Workspace preview\"><a class=\"ds-nav-link\" href=\"#overview\" aria-current=\"page\">Overview</a><a class=\"ds-nav-link\" href=\"#attendance\">Attendance</a></nav>",
+      "css": ".ds-nav{display:flex;flex-direction:column;gap:6px;background:var(--pine);padding:18px}.ds-nav-link{display:flex;align-items:center;min-height:46px;padding:12px 13px;border-radius:7px;color:#c9dacf;text-decoration:none;font:550 .875rem/1.6 var(--font,Manrope,Arial,sans-serif)}.ds-nav-link:hover{background:#234f43;color:white}.ds-nav-link[aria-current]{background:var(--moss);color:var(--pine-dark);font-weight:750}.ds-nav-link:focus-visible{outline:3px solid var(--focus,#56846b);outline-offset:4px}"
+    },
+    {
+      "name": "Status badges",
+      "kind": "chip",
+      "refersTo": "badge-approved",
+      "description": "Text accompanies semantic colors in every state.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-badge ds-approved\">Approved</span><span class=\"ds-badge ds-pending\">Pending</span><span class=\"ds-badge ds-rejected\">Rejected</span><span class=\"ds-badge ds-neutral\">Cancelled</span></div>",
+      "css": ".ds-badges{display:flex;flex-wrap:wrap;gap:8px}.ds-badge{display:inline-flex;align-items:center;padding:4px 9px;border-radius:5px;font:750 .875rem/1.5 var(--font,Manrope,Arial,sans-serif);white-space:nowrap}.ds-approved{background:#e3f0e7;color:#2a6343}.ds-pending{background:#faf0d9;color:#805d20}.ds-rejected{background:#fae8e6;color:#a23d35}.ds-neutral{background:#eef1ee;color:#586b61}@media(max-width:680px){.ds-badge{font-size:.8125rem}}"
+    },
+    {
+      "name": "Work surface",
+      "kind": "card",
+      "refersTo": "surface",
+      "description": "Flat white bordered section with a restrained serif heading.",
+      "html": "<section class=\"ds-surface\"><header class=\"ds-surface-head\"><h2>Your workday</h2><p>One small check-in. Your day, accounted for.</p></header></section>",
+      "css": ".ds-surface{background:var(--white);border:1px solid var(--line);border-radius:var(--radius,12px);overflow:hidden;color:var(--ink)}.ds-surface-head{padding:23px 25px 17px}.ds-surface h2{margin:0;font:500 1.25rem/1.35 var(--display,Lora,Georgia,serif)}.ds-surface p{margin:5px 0 0;color:var(--muted);font:400 .8125rem/1.6 var(--font,Manrope,Arial,sans-serif)}@media(max-width:680px){.ds-surface-head{padding:20px 18px 16px}.ds-surface h2{font-size:1.125rem}}"
+    },
+    {
+      "name": "Availability cell",
+      "kind": "custom",
+      "description": "The weekly signature pairs a date with a written availability state.",
+      "html": "<div class=\"ds-week\"><div class=\"ds-week-date\"><span>Mon</span><b>23</b><small>Today</small></div><span class=\"ds-check\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"m5 12 4 4L19 6\"/></svg></span><p>Team available</p></div>",
+      "css": ".ds-week{padding:17px 20px;min-height:150px;min-width:135px;background:#f0f6e8;color:var(--ink);font-family:var(--font,Manrope,Arial,sans-serif)}.ds-week-date{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:.875rem;margin-bottom:15px}.ds-week-date b{font-weight:750;color:var(--ink)}.ds-week-date small{margin-left:auto;font-size:.75rem;color:#3e5d36;background:#dfedca;border-radius:3px;padding:1px 5px}.ds-check{display:flex;align-items:center;height:25px;color:#73977a}.ds-week p{font-size:.875rem;color:#5f7165;margin:7px 0 0}@media(max-width:850px){.ds-week-date small{display:none}}@media(max-width:680px){.ds-week{padding:16px 13px}.ds-week-date,.ds-week p{font-size:.8125rem}}"
+    },
+    {
+      "name": "Holiday date tile",
+      "kind": "custom",
+      "description": "A concise day and month beside a named holiday.",
+      "html": "<time class=\"ds-date\" datetime=\"2026-12-25\"><b>25</b><small>Dec</small></time>",
+      "css": ".ds-date{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;min-width:48px;min-height:53px;border:1px solid var(--line);background:#f6f8f5;border-radius:7px;color:var(--ink);font-family:var(--font,Manrope,Arial,sans-serif);line-height:1.3}.ds-date b{font-size:1.125rem;font-weight:650}.ds-date small{font-size:.8125rem;font-weight:650;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Pine green workspace",
+    "overview": "A calm, practical people workspace with botanical field-guide clarity. A deep pine navigation rail anchors white work surfaces on a cool green ground. Restrained serif headings introduce a human voice while sans-serif controls and aligned data support daily work.\n\nThe material is quiet and mostly flat: fine rules, measured spacing, moss highlights, and compact text labels. Working views prioritize readable dates, balances, states, and controls. Illustration is not part of the implemented system; the app uses SVG interface icons and an SVG favicon.",
+    "keyCharacteristics": [
+      "Pine navigation with a moss current-page highlight.",
+      "Lora headings paired with Manrope controls and data.",
+      "White bordered surfaces with restrained corners.",
+      "Explicit text states and horizontally scrollable dense views."
+    ],
+    "rules": [
+      {
+        "name": "The Written State Rule",
+        "body": "Color supports a visible status or leave-type label; it never carries the meaning alone.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep written state labels beside semantic colors.",
+      "Do use Lora for headings and Manrope for controls, tables, and data.",
+      "Do preserve visible keyboard focus and reduced-motion behavior.",
+      "Do contain wide weekly, calendar, and table content within horizontal scroll regions."
+    ],
+    "donts": [
+      "Don't add resting card shadows to the flat workspace surfaces.",
+      "Don't shrink operational dates and states to recover desktop density on mobile.",
+      "Don't turn the leave-type markers into unlabeled status indicators."
+    ]
+  }
+}

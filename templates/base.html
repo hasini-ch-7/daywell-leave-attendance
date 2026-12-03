@@ -1,0 +1,16 @@
+{% load static ui %}<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#163e35"><title>{% block title %}Overview{% endblock %} · Daywell</title><link rel="icon" href="{% static 'favicon.svg' %}" type="image/svg+xml"><link rel="stylesheet" href="{% static 'app.css' %}"><script src="{% static 'app.js' %}" defer></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="{% url 'dashboard' %}"><span class="brand-mark">{% icon 'leaf' %}</span>daywell<span class="brand-dot">.</span></a><div class="workspace-label">Your people workspace</div>
+<nav aria-label="Main navigation">
+<a href="{% url 'dashboard' %}" {% if page == 'dashboard' %}aria-current="page"{% endif %}>{% icon 'grid' %}Overview</a>
+<a href="{% url 'attendance' %}" {% if page == 'attendance' %}aria-current="page"{% endif %}>{% icon 'clock' %}Attendance</a>
+<a href="{% url 'leave' %}" {% if page == 'leave' %}aria-current="page"{% endif %}>{% icon 'leaf' %}My leave</a>
+<a href="{% url 'calendar' %}" {% if page == 'calendar' %}aria-current="page"{% endif %}>{% icon 'calendar' %}Team calendar</a>
+<a href="{% url 'people' %}" {% if page == 'people' %}aria-current="page"{% endif %}>{% icon 'users' %}People</a>
+{% if user.can_review %}<div class="nav-rule"></div><a href="{% url 'approvals' %}" {% if page == 'approvals' %}aria-current="page"{% endif %}>{% icon 'approval' %}Approvals{% if pending_approvals %}<span class="nav-count">{{ pending_approvals }}</span>{% endif %}</a><a href="{% url 'reports' %}" {% if page == 'reports' %}aria-current="page"{% endif %}>{% icon 'chart' %}Reports</a>{% endif %}
+{% if user.is_staff %}<a href="{% url 'admin:index' %}">{% icon 'settings' %}HR administration</a>{% endif %}
+</nav>
+<div class="sidebar-bottom"><div class="quiet-note">Good work starts with<br>a little breathing room.</div><a class="profile" href="{% url 'password' %}"><span class="avatar">{{ user.initials }}</span><span><b>{{ user.display_name }}</b><small>{{ user.get_role_display }}</small></span></a><form action="{% url 'logout' %}" method="post">{% csrf_token %}<button class="signout">{% icon 'logout' %}Sign out</button></form></div></aside>
+<div class="app-shell"><header class="topbar"><div class="breadcrumb"><button class="icon-button mobile-toggle" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">{% icon 'menu' %}</button><span>Workspace</span><span class="slash">/</span><strong>{% block breadcrumb %}Overview{% endblock %}</strong></div><div class="top-date">{% icon 'calendar' %}{{ today|date:'D, d M Y' }}</div></header>
+<main id="main" tabindex="-1">{% if messages %}<div class="messages" aria-live="polite">{% for message in messages %}<div class="message {{ message.tags }}">{% icon 'info' %}<span>{{ message }}</span></div>{% endfor %}</div>{% endif %}{% block content %}{% endblock %}</main><footer class="footer"><span>Daywell · Leave & attendance</span><span>All times in {{ workspace_timezone }}</span></footer></div></body></html>
